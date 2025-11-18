@@ -1,0 +1,4 @@
+version: "1.0"
+entrypoint: ["python3","handler.py"]
+requirements:
+  - pip: []
